@@ -4,4 +4,5 @@ The project is defined as a single package that contains all the files in one fo
 
 1. Copy the FinanceScraper folder to the same folder where your main script is located.
 2. In your script add the following lines to import the FinanceScraper package:
+
 `from FinanceScrapper.yahoo.scrape import *`
